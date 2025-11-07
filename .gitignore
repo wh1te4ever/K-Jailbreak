@@ -1,0 +1,63 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+
+## Obj-C/Swift specific
+*.hmap
+
+## App packaging
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+#
+# We recommend against adding the Pods directory to your .gitignore. However
+# you should judge for yourself, the pros and cons are mentioned at:
+# https://guides.cocoapods.org/using/using-cocoapods.html#should-i-check-the-pods-directory-into-source-control
+#
+# Pods/
+#
+# Add this line if you want to avoid checking in source code from the Xcode workspace
+# *.xcworkspace
+
+# Carthage
+#
+# Add this line if you want to avoid checking in source code from Carthage dependencies.
+# Carthage/Checkouts
+
+Carthage/Build/
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo.
+# Instead, use fastlane to re-generate the screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+K-Jailbreak/._amfi.h
+K-Jailbreak/._amfi.m
+K-Jailbreak/._bootstrap.h
+K-Jailbreak/._bootstrap.m
+K-Jailbreak/._codesign.h
+K-Jailbreak/._cs_blob.h
+K-Jailbreak/._jailbreak.h
+K-Jailbreak/._jailbreak.m
+K-Jailbreak/._krw.h
+K-Jailbreak/._krw.m
+K-Jailbreak/._remount.h
+K-Jailbreak/._remount.m
+K-Jailbreak/._ViewController.h
+K-Jailbreak/._xpc.h
+K-Jailbreak/bootstrap/._helloworld
+K-Jailbreak/bootstrap/._launchctl
+/K-Jailbreak/bootstrap/bins
+K-Jailbreak.xcodeproj/._project.xcworkspace
